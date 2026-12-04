@@ -5,7 +5,7 @@ Thanks for your interest in improving StrideIQ! This guide covers local setup, t
 ## Ground rules
 
 - Read [AGENTS.md](AGENTS.md) before non-trivial changes — it explains the product split (Dashboard / Intelligence / Coach) and the core code rules (no raw Strava CSV in UI, LLMs call tools, running vs. ecosystem, etc.).
-- Be kind and constructive. This project follows a [Code of Conduct](CODE_OF_CONDUCT.md).
+- Be kind and constructive.
 
 ## Local setup
 
@@ -113,4 +113,4 @@ fails when the component becomes unusable, not when it is restyled.
 
 ## Reporting bugs / requesting features
 
-Use the [issue templates](https://github.com/Padraigobrien08/strideiq/issues/new/choose). For security issues, follow [SECURITY.md](SECURITY.md) instead of opening a public issue.
+Use the [issue templates](https://github.com/Padraigobrien08/strideiq/issues/new/choose). For security issues, use GitHub's private vulnerability reporting (Security tab → Report a vulnerability) instead of opening a public issue.

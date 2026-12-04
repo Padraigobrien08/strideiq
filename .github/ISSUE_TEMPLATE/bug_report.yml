@@ -6,7 +6,7 @@ body:
     attributes:
       value: |
         Thanks for reporting a bug! Please don't include Strava data with personal
-        info (names, GPS, tokens). For security issues, see SECURITY.md instead.
+        info (names, GPS, tokens). For security issues, use GitHub's private vulnerability reporting (Security tab → Report a vulnerability) instead.
   - type: textarea
     id: what-happened
     attributes:
